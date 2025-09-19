@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://bhbol4aeeqsmn"]
+
+[ext_resource type="PackedScene" uid="uid://dwvmaokhhnxwb" path="res://smg/hitscan_weapon.tscn" id="1_hj211"]
+[ext_resource type="PackedScene" uid="uid://2a8jpdcsp3gd" path="res://smg/SMG.glb" id="2_752i5"]
+
+[node name="SMG" node_paths=PackedStringArray("weapon_mesh") instance=ExtResource("1_hj211")]
+weapon_mesh = NodePath("SMG")
+
+[node name="SMG" parent="." index="1" instance=ExtResource("2_752i5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, -0.35, -1)
+
+[node name="RayCast3D" parent="." index="2"]
+target_position = Vector3(0, 0, -100)
